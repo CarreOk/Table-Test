@@ -1,0 +1,87 @@
+<html>
+<head>
+    <title>Ethical Frameworks and Predictive Policing</title>
+    <meta charset="UTF-8">
+
+    <style>
+        .table-editor {
+            border-collapse: collapse;
+            width: 100%;
+        }       .table-editor th, .table-editor td {
+            border: 1px solid black;
+            padding: 8px;
+        }       .table-editor th {
+            background-color: #f2f2f2;
+        }   </style>   
+         </head>
+<body>
+
+
+<p>Each of these metaethical frameworks may give different perspectives about the case of predictive policing.</p>
+<p></p>
+<table class="table-editor" style="min-width: 75px">
+    <colgroup>
+        <col>
+        <col>
+        <col>
+    </colgroup>
+    <tbody>
+        <tr>
+            <th colspan="1" rowspan="1" style="border-width: 1px;; vertical-align: middle;">
+                <p>Framework</p>
+            </th>
+            <th colspan="1" rowspan="1" style="border-width: 1px;; vertical-align: middle;">
+                <p>Definition</p>
+            </th>
+            <th colspan="1" rowspan="1" style="border-width: 1px;; vertical-align: middle;">
+                <p>Application to PredPol</p>
+            </th>
+        </tr>
+        <tr>
+            <td colspan="1" rowspan="1" style="border-width: 1px;; vertical-align: middle;">
+                <p><strong>Consequentialism</strong></p>
+            </td>
+            <td colspan="1" rowspan="1" style="border-width: 1px;; vertical-align: middle;">
+                <p>The goodness of an action is determined by the outcomes that are the consequences of that action.</p>
+            </td>
+            <td colspan="1" rowspan="1" style="border-width: 1px;; vertical-align: middle;">
+                <p>Predictive policing is an ethical approach to the problem of crime in a city because it will lead to
+                    a decrease in the overall number of crimes committed without requiring more to be spent on hiring
+                    and training police.</p>
+                <p></p>
+                <p>-or-</p>
+                <p></p>
+                <p>Predictive policing is an unethical approach to criminal justice because it results in an increase of
+                    historically marginalized people in the criminal justice system.</p>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="1" rowspan="1" style="border-width: 1px;; vertical-align: middle;">
+                <p><strong>Deontology</strong></p>
+            </td>
+            <td colspan="1" rowspan="1" style="border-width: 1px;; vertical-align: middle;">
+                <p>An action is right if it follows universal ethical rules and wrong if it breaks these rules.</p>
+            </td>
+            <td colspan="1" rowspan="1" style="border-width: 1px;; vertical-align: middle;">
+                <p>This program treats humans as having no agency and no self worth, as being slaves to circumstance who
+                    do not have the ability to make their own choices, therefore it is not a just program.</p>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="1" rowspan="1" style="border-width: 1px;; vertical-align: middle;">
+                <p><strong>Relativism</strong></p>
+            </td>
+            <td colspan="1" rowspan="1" style="border-width: 1px;; vertical-align: middle;">
+                <p>An action is right if it is viewed as such by some society, so the same action may be right in one
+                    society and wrong in another.</p>
+            </td>
+            <td colspan="1" rowspan="1" style="border-width: 1px;; vertical-align: middle;">
+                <p>It depends on which society we are talking about. Those who are doing the predictive policing may
+                    find it to be ethical; those who are having the predictive policing done to them may see it the
+                    opposite way.</p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+</body>
+</html>
